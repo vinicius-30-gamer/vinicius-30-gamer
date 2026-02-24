@@ -1,4 +1,8 @@
-## Hi there 👋
+Hi! My Name is Vinicius and i want to do a brief summary of my professional being
+I`m currently working on a rpg game which the protagonist is a indigenous in the colony era 
+i dont know how to program yet but eventually i will be able to program without major help
+i like playing video games, reading books and go watch movies and tv shows
+im in the last year of high school and i am really faithful that this year will be good
 
 <!--
 **vinicius-30-gamer/vinicius-30-gamer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
